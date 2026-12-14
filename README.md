@@ -1,18 +1,53 @@
-# Sprich!
+<p align="center">
+  <img src="gorseller/sprich.png" width="116" alt="Sprich! • Türkçe ve Almanca konuşma balonları">
+</p>
+<h1 align="center">Minecraft oynarken Almanca öğren</h1>
+<p align="center">
+  Buğdayı topladın. <strong><em>Der, die, das…</em></strong> Hangisi?<br>
+  <em>Der Weizen</em> diye yanıtla, kart yeşile dönsün.
+</p>
+<p align="center">
+  <a href="https://github.com/TheWinderst/Sprich/releases/download/v0.2.1-mc26.4/sprich-0.2.1%2Bmc26.4.jar"><strong>Sprich! indir (.jar)</strong></a> · <a href="#kurulum">Kurulum</a> · <a href="https://x.com/aiyorumluyorum/status/2132098530101830003">İzle (27 sn)</a>
+</p>
+<p align="center">
+  <img width="49%" src="gorseller/tarla.png" alt="Buğday tarlasında der Weizen kartı açıldı, 8 saniye kaldı">
+  <img width="49%" src="gorseller/basari.png" alt="Doğru yanıttan sonra der Weizen kartı yeşile döndü">
+</p>
+<p align="center"><strong>Java 26.4 · Fabric · Türkçe destekli</strong></p>
 
-**Minecraft oynarken Türkçe destekle Almanca öğren.** Buğdayı topladığında *der Weizen* kartı açılır. Kelimeyi dinle, artikeliyle söyle ya da yaz. Ağaç keserken öğretmen *Ich fälle den Baum* der ve Türkçesini gösterir. Sonra öğrendiğin kelime ve cümleleri sorar.
+## Neden <em>der Weizen</em>, sonra <em>den Weizen</em>?
 
-[**Sprich! modunu indir**](https://github.com/TheWinderst/Sprich/releases/latest) · [Kurulum](#kurulum) · [İlham kaynakları](#sprich-hangi-modlardan-ilham-aldı)
+Kartta *der Weizen* yazar. Öğretmen “Buğdayı alıyorum” derken *Ich nehme **den** Weizen* duyarsın. Buğday, cümlede aldığın şey olduğu için *der* burada *den* olur.
 
-![Buğday toplayınca açılan sesli Almanca kartı ve öğretmen altyazısı](gorseller/kart.png)
+![Öğretmen “Ich nehme den Weizen” diyor. Altyazıda “Buğdayı alıyorum.” yazıyor.](gorseller/kart.png)
+
+### Köylüden Almanca indirim iste
+
+*Guten Tag, könnten Sie mir bitte einen Rabatt geben?*<br>
+Merhaba, bana indirim yapabilir misiniz?
+
+[Mikrofonu kurduktan sonra](#mikrofonla-oynamak) bir köylüye bakıp bunu söyle. Kibar bir istek sana **İndirim II** kazandırabilir.
+
+![Almanca pazarlıktan sonra köylünün üzerinde yeşil parçacıklar ve “Çok kibar! İndirim II” mesajı](gorseller/pazarlik.png)
+
+### Meşe tahtasını 12 saniyede bulabilir misin?
+
+Öğretmen oyunda karşılaştığın kelimeleri ve yaptığın işleri sorar. **1–4** tuşlarıyla cevap ver. **H** ile defterini açıp kelimenin artikelini, çoğulunu ve sonraki tekrar zamanını gör. Aralıklı tekrar zamanı gelince kart yeniden karşına çıkar.
+
+<p>
+  <img width="49%" src="gorseller/ogretmen.png" alt="Meşe tahtasının Almancasını soran dört seçenekli öğretmen sorusu">
+  <img width="49%" src="gorseller/defter.png" alt="Defterde die Kalzitsäule, çoğulu, örnek cümlesi ve 10 dakika sonraki tekrar">
+</p>
 
 ## Kurulum
 
-1. **Minecraft Java Edition 26.4** için [Fabric Loader](https://fabricmc.net/use/installer/) 0.20.1 ve Java 25 kullan.
-2. [Fabric API](https://modrinth.com/mod/fabric-api/versions?g=26.4) 0.169.3+26.4 ile [Sprich! JAR dosyasını](https://github.com/TheWinderst/Sprich/releases/latest) oyun profilinin `mods` klasörüne koy. GitHub’daki kaynak kod arşivlerini indirmen gerekmez.
-3. Fabric profilini aç ve hayatta kalma modunda bir eşya topla. Birlikte oynarken sunucuda ve oyuncularda aynı Sprich! sürümünü kullan.
+1. **Java 25** ile **Minecraft Java Edition 26.4** için [Fabric Loader 0.20.1](https://fabricmc.net/use/installer/) kur.
+2. [Sprich! 0.2.1 (.jar)](https://github.com/TheWinderst/Sprich/releases/download/v0.2.1-mc26.4/sprich-0.2.1%2Bmc26.4.jar) ve [Fabric API 0.169.3+26.4](https://modrinth.com/mod/fabric-api/versions?g=26.4) dosyalarını oyun profilindeki `mods` klasörüne koy. Çok oyunculu oyunda ikisini de sunucuya ve her oyuncunun bilgisayarına kur.
+3. Fabric profilini aç. **K → Zorluk → Kolay** seçip hayatta kalma modunda ilk eşyanı topla. Mikrofonun yoksa **T** veya **Enter** ile cevabını yaz.
 
-**Normal zorlukta** ilk öğrenme kartının süresi dolarsa envanterdeki o eşyanın tamamı silinir. Eşyalarını korumak için başlarken **K → Zorluk → Kolay** ayarını seç. Tekrar kartlarında eşya silinmez.
+> **Eşyalarını korumak için Kolay ile başla.** Normal zorlukta yeni bir kelimenin ilk kartında süre biterse envanterindeki o eşyanın tamamı silinir. Tekrar kartlarında eşya kaybetmezsin.
+
+[Tüm sürümler ve dosya doğrulama kodları](https://github.com/TheWinderst/Sprich/releases) · [Sorun bildir](https://github.com/TheWinderst/Sprich/issues)
 
 ## İlk oyun
 
@@ -26,16 +61,10 @@
 
 Oyun dilini **Deutsch (Türkçe)** seçtiğinde eşya ve blok adlarını *Weizen (Buğday)* gibi iki dilde görürsün. `/sprich liste` öğrendiklerini ve tekrar zamanlarını, `/sprich durum` ilerlemeni gösterir. `/sprich aus` ile ara verip `/sprich an` ile sürdürebilirsin.
 
-![Öğretmenin Türkçe destekli kelime sorusu](gorseller/ogretmen.png)
-
 <details>
-<summary>Defter, yazılı yanıt ve köylüyle pazarlık</summary>
+<summary>Mikrofonsuz oyun nasıl görünüyor?</summary>
 
-![Defterde Almanca artikel, çoğul, Türkçe anlam ve sonraki tekrar](gorseller/defter.png)
-
-![Whisper kurulmadan açılan yazılı yanıt kutusu](gorseller/yazili.png)
-
-![Kibar bir Almanca cümleyle köylüden alınan İndirim II](gorseller/pazarlik.png)
+![T veya Enter ile açılan yazılı yanıt kutusu](gorseller/yazili.png)
 
 </details>
 
@@ -50,7 +79,7 @@ whisper=sprich/whisper/whisper-cli.exe
 modell=sprich/ggml-large-v3-turbo-q5_0.bin
 ```
 
-macOS ve Linux’ta `whisper` için `whisper-cli` dosyasının tam yolunu yaz. Oyunu yeniden açıp **K → Mikrofon testi** ile dene. Bir köylüye bakarken *Guten Tag, könnten Sie mir bitte einen Rabatt geben?* demeyi dene.
+macOS ve Linux’ta `whisper` için `whisper-cli` dosyasının tam yolunu yaz. Oyunu yeniden açıp **K → Mikrofon testi** ile dene.
 
 **API anahtarı gerekmez.** Telaffuz kayıtları modun içindedir. Mikrofon sesi bilgisayarında işlenir. Ortak oyun komutları açıkken mikrofon kartlar arasında da dinleyebilir. Ses kaydı bilgisayarında kalır. Puanlar, komutlar ve oyun olayları Minecraft sunucusuyla paylaşılır. Serbest yapay zekâ sohbeti yoktur.
 
